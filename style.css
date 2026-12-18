@@ -189,7 +189,7 @@ body {
 }
 
 .nav-logo img {
-  height: 70px;
+  height: 90px;
   width: auto;
   transition: transform 0.3s ease;
   filter: drop-shadow(0 2px 8px rgba(200,146,42,0.3));
@@ -1576,7 +1576,7 @@ body {
 }
 
 .footer-brand img {
-  height: 50px;
+  height: 75px;
   width: auto;
   margin-bottom: 1rem;
   filter: drop-shadow(0 2px 8px rgba(200,146,42,0.2));
